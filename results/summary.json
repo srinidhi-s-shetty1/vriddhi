@@ -1,0 +1,151 @@
+{
+  "IN": {
+    "full": {
+      "period": "2014-01-02 to 2026-11-27",
+      "cagr": -0.09742587813132186,
+      "max_dd": -0.748046015691171,
+      "bench_cagr": 0.11624592506592202,
+      "bench_max_dd": -0.38439852452742107,
+      "trades": 616,
+      "trades_per_year": 47.74915110356536,
+      "win_rate": 0.35714285714285715,
+      "avg_r": -0.2600889762576381,
+      "profit_factor": 0.6244680683363103,
+      "worst_losing_streak": 11,
+      "position_days_per_calendar_day": 1.1073853989813243
+    },
+    "in_sample": {
+      "period": "2014-01-02 to 2020-12-31",
+      "cagr": -0.0888057921721721,
+      "max_dd": -0.5157986417676605,
+      "bench_cagr": 0.1227316466743158,
+      "bench_max_dd": -0.38439852452742107,
+      "trades": 320,
+      "trades_per_year": 45.74559686888454,
+      "win_rate": 0.35,
+      "avg_r": -0.2417383343683877,
+      "profit_factor": 0.6334947569016746,
+      "worst_losing_streak": 11,
+      "position_days_per_calendar_day": 1.0688845401174167
+    },
+    "out_of_sample": {
+      "period": "2020-12-31 to 2026-11-27",
+      "cagr": -0.1075310590955103,
+      "max_dd": -0.5072173061257188,
+      "bench_cagr": 0.10861194359062543,
+      "bench_max_dd": -0.17229756084670067,
+      "trades": 296,
+      "trades_per_year": 50.12239221140473,
+      "win_rate": 0.36486486486486486,
+      "avg_r": -0.27992750802980076,
+      "profit_factor": 0.6062443857072604,
+      "worst_losing_streak": 8,
+      "position_days_per_calendar_day": 1.152990264255911
+    },
+    "kill_switch_fired": [
+      "2015-04-30",
+      "2016-06-24",
+      "2016-11-11",
+      "2017-06-28",
+      "2017-12-20",
+      "2019-03-22",
+      "2019-12-03",
+      "2020-11-25",
+      "2021-04-20",
+      "2021-11-26",
+      "2022-04-20",
+      "2023-06-14",
+      "2024-11-04",
+      "2025-07-22",
+      "2025-12-08"
+    ],
+    "by_setup": {
+      "count": {
+        "breakout": 85,
+        "pullback": 531
+      },
+      "mean": {
+        "breakout": -0.152,
+        "pullback": -0.277
+      }
+    },
+    "by_exit": {
+      "stop": 281,
+      "time": 179,
+      "target": 125,
+      "breakeven/trail": 31
+    }
+  },
+  "US": {
+    "full": {
+      "period": "2014-01-02 to 2026-11-25",
+      "cagr": -0.023212619330806872,
+      "max_dd": -0.43239854881183926,
+      "bench_cagr": 0.11176926175989044,
+      "bench_max_dd": -0.3392496000265327,
+      "trades": 754,
+      "trades_per_year": 58.47101910828025,
+      "win_rate": 0.39920424403183025,
+      "avg_r": -0.060057791163906415,
+      "profit_factor": 0.9268191070095526,
+      "worst_losing_streak": 12,
+      "position_days_per_calendar_day": 1.321656050955414
+    },
+    "in_sample": {
+      "period": "2014-01-02 to 2020-12-31",
+      "cagr": 0.017130743769058654,
+      "max_dd": -0.25428528319135346,
+      "bench_cagr": 0.10809046773708597,
+      "bench_max_dd": -0.3392496000265327,
+      "trades": 383,
+      "trades_per_year": 54.75176125244619,
+      "win_rate": 0.4281984334203655,
+      "avg_r": 0.002064600551814926,
+      "profit_factor": 1.0853350231797527,
+      "worst_losing_streak": 12,
+      "position_days_per_calendar_day": 1.3138943248532289
+    },
+    "out_of_sample": {
+      "period": "2020-12-31 to 2026-11-25",
+      "cagr": -0.06897617494546682,
+      "max_dd": -0.3704777568355173,
+      "bench_cagr": 0.11614672207348087,
+      "bench_max_dd": -0.2542509661923039,
+      "trades": 371,
+      "trades_per_year": 62.88062645011601,
+      "win_rate": 0.3692722371967655,
+      "avg_r": -0.1241895324769018,
+      "profit_factor": 0.8005163520558849,
+      "worst_losing_streak": 11,
+      "position_days_per_calendar_day": 1.3308584686774942
+    },
+    "kill_switch_fired": [
+      "2015-03-06",
+      "2015-08-20",
+      "2020-09-23",
+      "2021-01-27",
+      "2021-09-30",
+      "2024-05-01",
+      "2024-10-25",
+      "2025-03-04",
+      "2026-03-16",
+      "2026-08-03"
+    ],
+    "by_setup": {
+      "count": {
+        "breakout": 43,
+        "pullback": 711
+      },
+      "mean": {
+        "breakout": -0.112,
+        "pullback": -0.057
+      }
+    },
+    "by_exit": {
+      "stop": 348,
+      "time": 204,
+      "target": 157,
+      "breakeven/trail": 45
+    }
+  }
+}

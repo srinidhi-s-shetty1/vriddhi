@@ -1,0 +1,17 @@
+# Render Blueprint: the Vriddhi dashboard as a FREE web service.
+# Free services sleep after 15 minutes without visitors and take about a minute to wake.
+services:
+  - type: web
+    name: vriddhi-dashboard
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run dashboard.py --server.port $PORT --server.address 0.0.0.0 --server.headless true
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: DATABASE_URL        # your Neon connection string, entered in the Render dashboard
+        sync: false
+      - key: DASHBOARD_PASSWORD  # the password for your dashboard login
+        sync: false
